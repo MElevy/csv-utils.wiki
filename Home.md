@@ -1,5 +1,8 @@
 # csv-utils
 Welcome to the csv-utils wiki!
+
+**WARNING: this wiki is for version 2 the latest version is 3.**
+
 Csv utils is a small module that allows you to read and write csv files. Here are the functions that its latest version has:
 ## write_row
 write_row(filename,*row_values, a=False)
